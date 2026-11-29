@@ -7,7 +7,7 @@ A scheduled run happens twice a week (Jamaica time, UTC-5) and queues posts in B
 | **Tuesday 6:17pm** | Thu 8am + 7pm, Fri 8am + **7pm REEL**, Sat 8am + 7pm (6 posts) |
 | **Saturday 6:17pm** | Sun 8am + **7pm REEL**, Mon 8am, Tue 8am, Wed 8am (5 posts) |
 
-Always list Buffer's scheduled posts first and skip any slot that already has a post. Buffer's free plan holds 10 scheduled posts at once.
+Always list Buffer's scheduled posts first and skip any slot that already has a post. Buffer's free plan holds 10 scheduled posts per channel at once.
 
 ## How to run
 1. `git clone --depth 1 https://github.com/WahDiWord/wahdiword-posts` (this repo).
@@ -21,7 +21,7 @@ Always list Buffer's scheduled posts first and skip any slot that already has a 
    - reels: metadata `{"instagram":{"type":"reel","shouldShareToFeed":true}}`, assets `[{"video":{"url":"https://raw.githubusercontent.com/WahDiWord/wahdiword-posts/main/posts/reels/<date>-pm.mp4"}}]`
    - evening posts: dueAt `YYYY-MM-DDT19:00:00-05:00`
 6. Add the new posts to `log.json`, commit, push.
-7. Buffer's free plan holds 10 scheduled posts at once. If a post is refused for that reason, schedule what fits and finish the rest next run.
+7. Buffer's free plan holds 10 scheduled posts per channel at once. If a post is refused for that reason, schedule what fits and finish the rest next run.
 
 ## Rules (from the owner, never break)
 - No em dashes anywhere (captions, pictures, alt text).
