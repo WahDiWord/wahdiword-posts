@@ -116,7 +116,8 @@
   "kicker": "PATWAH LESSON",
   "title": "Dry land tourist",
   "tiles": "DRY LAND",
-  "picture": "posts/2026-11-26/2026-12-01.png"
+  "picture": "posts/2026-11-26/2026-12-01.png",
+  "time": "12pm"
  },
  {
   "date": "2026-12-02-tt",
@@ -128,5 +129,16 @@
   "theme": "night",
   "reel": true,
   "bed": 1
+ },
+ {
+  "date": "2026-12-01-tt-pm",
+  "platform": "tiktok",
+  "kicker": "PATWAH LESSON (REEL)",
+  "title": "Tuesday mood",
+  "tiles": "HOL A VIBE",
+  "tilly": "mint-wave",
+  "theme": "purple",
+  "reel": true,
+  "bed": 2
  }
 ]
