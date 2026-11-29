@@ -117,7 +117,7 @@
   "title": "Dry land tourist",
   "tiles": "DRY LAND",
   "picture": "posts/2026-11-26/2026-12-01.png",
-  "time": "12pm"
+  "slot": "2026-12-01 08:00"
  },
  {
   "date": "2026-12-02-tt",
@@ -139,6 +139,100 @@
   "tilly": "mint-wave",
   "theme": "purple",
   "reel": true,
+  "bed": 2,
+  "slot": "2026-12-01 17:00"
+ },
+ {
+  "date": "2026-11-29-noon",
+  "platform": "instagram",
+  "slot": "2026-11-29 12:00",
+  "kicker": "FILL IN DI BLANK",
+  "title": "Sunday dinner nuh complete widout ___",
+  "tilly": "coral-wave",
+  "theme": "pink"
+ },
+ {
+  "date": "2026-11-30-noon",
+  "platform": "instagram",
+  "slot": "2026-11-30 12:00",
+  "kicker": "PATWAH LESSON",
+  "title": "Buss a laugh",
+  "tiles": "BUSS A LAUGH",
+  "tilly": "chrome-cheer",
+  "theme": "sea"
+ },
+ {
+  "date": "2026-11-30-pm",
+  "platform": "instagram",
+  "slot": "2026-11-30 19:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "answer": "MI BELLY FULL",
+  "reel": true,
+  "video": "2026-11-30-tt.mp4"
+ },
+ {
+  "date": "2026-12-01-noon",
+  "platform": "instagram",
+  "slot": "2026-12-01 12:00",
+  "kicker": "GAME FEATURE",
+  "title": "Miss a day? No stress (streak freeze)",
+  "tilly": "ice-stand",
+  "theme": "night"
+ },
+ {
+  "date": "2026-12-01-pm",
+  "platform": "instagram",
+  "slot": "2026-12-01 17:00",
+  "kicker": "PATWAH LESSON (REEL)",
+  "tiles": "HOL A VIBE",
+  "reel": true,
+  "video": "2026-12-01-tt.mp4"
+ },
+ {
+  "date": "2026-11-29-tt-am",
+  "platform": "tiktok",
+  "slot": "2026-11-29 08:00",
+  "kicker": "ISLAND TOUR",
+  "picture": "posts/2026-11-26/2026-11-29.png"
+ },
+ {
+  "date": "2026-11-29-tt",
+  "platform": "tiktok",
+  "slot": "2026-11-29 12:00",
+  "kicker": "PATWAH LESSON (REEL)",
+  "tiles": "SIX LOVE",
+  "tilly": "onyx-wave",
+  "theme": "sunset",
+  "reel": true,
+  "bed": 3
+ },
+ {
+  "date": "2026-11-30-tt-am",
+  "platform": "tiktok",
+  "slot": "2026-11-30 08:00",
+  "kicker": "RARE SKIN",
+  "picture": "posts/2026-11-26/2026-11-30.png"
+ },
+ {
+  "date": "2026-11-30-tt-noon",
+  "platform": "tiktok",
+  "slot": "2026-11-30 12:00",
+  "kicker": "GAME FEATURE (REEL)",
+  "title": "Island Nights",
+  "tilly": "galaxy-wave",
+  "theme": "night",
+  "reel": true,
   "bed": 2
+ },
+ {
+  "date": "2026-12-01-tt-am",
+  "platform": "tiktok",
+  "slot": "2026-12-01 12:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "answer": "MI TIAD",
+  "tilly": "marble-stand",
+  "theme": "pink",
+  "reel": true,
+  "bed": 1
  }
 ]
