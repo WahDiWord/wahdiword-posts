@@ -89,5 +89,44 @@
   "tiles": "",
   "tilly": "gold-wave",
   "theme": "gold"
+ },
+ {
+  "date": "2026-11-29-pm",
+  "platform": "tiktok",
+  "kicker": "PATWAH LESSON (REEL)",
+  "title": "Christmas a come!",
+  "tiles": "GRAND MARKET",
+  "reel": true,
+  "same_as": "instagram 2026-11-29-pm"
+ },
+ {
+  "date": "2026-11-30-tt",
+  "platform": "tiktok",
+  "kicker": "HOW YUH SEH... (REEL)",
+  "title": "\"I'm full\" inna patwah?",
+  "answer": "MI BELLY FULL",
+  "tilly": "coconut-cheer",
+  "theme": "gold",
+  "reel": true,
+  "bed": 3
+ },
+ {
+  "date": "2026-12-01-tt",
+  "platform": "tiktok",
+  "kicker": "PATWAH LESSON",
+  "title": "Dry land tourist",
+  "tiles": "DRY LAND",
+  "picture": "posts/2026-11-26/2026-12-01.png"
+ },
+ {
+  "date": "2026-12-02-tt",
+  "platform": "tiktok",
+  "kicker": "PATWAH LESSON (REEL)",
+  "title": "Every yaad know dis one",
+  "tiles": "LIGHT GAAN",
+  "tilly": "neon-wave",
+  "theme": "night",
+  "reel": true,
+  "bed": 1
  }
 ]
