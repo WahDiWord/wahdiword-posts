@@ -239,5 +239,85 @@
   "theme": "pink",
   "reel": true,
   "bed": 1
+ },
+ {
+  "date": "2026-11-29-yt",
+  "platform": "youtube",
+  "slot": "2026-11-29 12:00",
+  "kicker": "GUESS DI WORD (REEL)",
+  "tiles": "LIKKLE MORE",
+  "reel": true,
+  "video": "2026-11-27-pm.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-11-30-yt",
+  "platform": "youtube",
+  "slot": "2026-11-30 12:00",
+  "kicker": "PATWAH LESSON (REEL)",
+  "tiles": "SIX LOVE",
+  "reel": true,
+  "video": "2026-11-29-tt.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-12-01-yt",
+  "platform": "youtube",
+  "slot": "2026-12-01 12:00",
+  "kicker": "GAME FEATURE (REEL)",
+  "tiles": "Island Nights",
+  "reel": true,
+  "video": "2026-11-30-tt-noon.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-12-02-yt",
+  "platform": "youtube",
+  "slot": "2026-12-02 12:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "tiles": "MI BELLY FULL",
+  "reel": true,
+  "video": "2026-11-30-tt.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-12-03-yt",
+  "platform": "youtube",
+  "slot": "2026-12-03 12:00",
+  "kicker": "PATWAH LESSON (REEL)",
+  "tiles": "GRAND MARKET",
+  "reel": true,
+  "video": "2026-11-29-pm.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-12-04-yt",
+  "platform": "youtube",
+  "slot": "2026-12-04 12:00",
+  "kicker": "PATWAH LESSON (REEL)",
+  "tiles": "LIGHT GAAN",
+  "reel": true,
+  "video": "2026-12-02-tt.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-12-05-yt",
+  "platform": "youtube",
+  "slot": "2026-12-05 12:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "tiles": "MI TIAD",
+  "reel": true,
+  "video": "2026-12-01-tt-am.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-12-06-yt",
+  "platform": "youtube",
+  "slot": "2026-12-06 12:00",
+  "kicker": "PATWAH LESSON (REEL)",
+  "tiles": "HOL A VIBE",
+  "reel": true,
+  "video": "2026-12-01-tt.mp4",
+  "scheduled_on": "2026-11-29"
  }
 ]
