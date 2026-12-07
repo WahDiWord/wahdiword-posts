@@ -30,7 +30,7 @@ Always list Buffer's scheduled posts first and skip any slot that already has a 
 - Only use skins that are in the game (files in `assets/tilly`). Never show unreleased skins.
 - **Never post a Daily Word answer.** Teach words only from the Island Tour or Island Nights lists, or common greetings and sayings. Check every word with `python3 kit/check_word.py "WORD ONE" "WORD TWO"` before using it. BLOCKED means it is a Daily Word: never use it. Also never post words from the Daily Word dictionary in memory.
 - Patwah spelling as the game uses it. Keep the voice warm, funny and Jamaican.
-- Until the owner says the game is live: "Coming soon to Google Play" in every caption and `"footer": "Coming soon"`. After launch: "Download free on Google Play" and footer "Out now".
+- NEVER write "Coming soon" anywhere (captions, hashtags, reel end cards, YouTube descriptions). Since 2026-12-07 the owner wants serious launch promotion: captions end with "Wah Di Word? is out now on Google Play. Download free, link in bio" (Instagram/TikTok) or "Download free on Google Play" + https://play.google.com/store/apps/details?id=com.wahdiword.game (YouTube). Reel end card: "Download free on Google Play".
 - A "Guess di word" post reveals its answer at the top of the next day's caption.
 - Mix each week (11 posts, 2 are reels): about 3 patwah lessons, 1 "How yuh seh...", 1 "Guess di word", 1 game feature (Daily Word, streaks, Island Tour, Island Nights, Big Word Sunday, skins, challenges, friends and boards), 1 Tilly or skin spotlight, 1 fun engagement post (this or that, tag a friend, fill in the blank).
 - Rotate themes and Tilly skins/poses so no two days in a row look alike.

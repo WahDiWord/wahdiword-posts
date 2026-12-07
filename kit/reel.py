@@ -4,7 +4,7 @@ Usage: python3 kit/reel.py reel.json OUT.mp4
 reel.json: {"theme":"night", "kicker":"GUESS DI WORD", "title":"Yuh know|*dis one?*",
   "tiles":"??????" (shown first), "answer":"WORD" (optional: a 5-second "pause and comment" countdown plays, then the tiles flip to the answer),
   "lines":["Clue: ...", "..."] (up to 3 short lines), "tilly":"jamaica-wave", "bed":1|2|3,
-  "end":"Coming soon to Google Play"}
+  "end":"Download free on Google Play"}
 Spaces in tiles/answer make a gap. *stars* = yellow, | = new line.
 """
 import json, sys, os, html, re, wave, subprocess, shutil, tempfile
@@ -57,7 +57,7 @@ body{{margin:0}}*{{box-sizing:border-box}}
 <div style="font-size:50px;font-weight:900;color:#3A1A00;line-height:1.1">PAUSE & COMMENT<br>YUH GUESS!</div></div>
 <div id="num" style="margin-top:34px;width:170px;height:170px;border-radius:50%;background:#fff;box-shadow:0 10px 0 rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;font-size:110px;font-weight:900;color:{b}">5</div>
 <p style="margin:22px 0 0;font-size:40px;font-weight:800;color:#fff">Answer coming up...</p></div>
-<div class="end" id="end"><div class="lg">Wah Di <span>Word?</span></div><img src="file://{cheer}"><p class="s">{html.escape(p.get('end','Coming soon to Google Play'))}</p><p class="at">@wahdiword</p></div>
+<div class="end" id="end"><div class="lg">Wah Di <span>Word?</span></div><img src="file://{cheer}"><p class="s">{html.escape(p.get('end','Download free on Google Play'))}</p><p class="at">@wahdiword</p></div>
 </div><script>
 const H=document.getElementById('h');let fs=140;while((H.scrollWidth>980||H.offsetHeight>460)&&fs>64){{fs-=4;H.style.fontSize=fs+'px'}}
 let y=H.offsetTop+H.offsetHeight+60;const T=document.getElementById('tiles');const tt=[...T.querySelectorAll('.t')];
