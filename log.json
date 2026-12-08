@@ -1,387 +1,488 @@
 [
-  {
-    "date": "2026-11-26",
-    "kicker": "PATWAH LESSON",
-    "title": "Mek haste!",
-    "tiles": "MEK HASTE",
-    "tilly": "jamaica-wave",
-    "theme": "green"
-  },
-  {
-    "date": "2026-11-26-pm",
-    "kicker": "TAG A FRIEND",
-    "title": "Mi soon come",
-    "tiles": "MI SOON COME",
-    "tilly": "bubblegum-wave",
-    "theme": "pink"
-  },
-  {
-    "date": "2026-11-27",
-    "kicker": "HOW YUH SEH...",
-    "title": "\"I'm broke\" inna patwah?",
-    "tiles": "BRUK POCKET",
-    "tilly": "coconut-stand",
-    "theme": "gold"
-  },
-  {
-    "date": "2026-11-27-pm",
-    "kicker": "GUESS DI WORD (REEL)",
-    "title": "Yuh know dis one?",
-    "answer": "LIKKLE MORE",
-    "tilly": "sapphire-wave",
-    "theme": "night",
-    "reel": true
-  },
-  {
-    "date": "2026-11-28",
-    "kicker": "GUESS DI WORD",
-    "title": "Yuh know dis one?",
-    "tiles": "W??K G??D",
-    "tilly": "sapphire-wave",
-    "theme": "night",
-    "answer": "WALK GOOD"
-  },
-  {
-    "date": "2026-11-28-pm",
-    "kicker": "BIG WORD SUNDAY",
-    "title": "Sundays a di big one",
-    "tilly": "emerald-cheer",
-    "theme": "sea"
-  },
-  {
-    "date": "2026-11-29",
-    "kicker": "ISLAND TOUR",
-    "title": "14 parishes. One road trip.",
-    "tiles": "",
-    "tilly": "sky-cheer",
-    "theme": "sea"
-  },
-  {
-    "date": "2026-11-29-pm",
-    "kicker": "PATWAH LESSON (REEL)",
-    "title": "Christmas a come!",
-    "tiles": "GRAND MARKET",
-    "tilly": "ruby-cheer",
-    "theme": "green",
-    "reel": true,
-    "bed": 2,
-    "slot": "2026-12-01 19:00"
-  },
-  {
-    "date": "2026-11-30",
-    "kicker": "RARE SKIN",
-    "title": "Di Fire skin nuh come easy",
-    "tiles": "",
-    "tilly": "fire-cheer",
-    "theme": "sunset"
-  },
-  {
-    "date": "2026-12-01",
-    "kicker": "PATWAH LESSON",
-    "title": "Dry land tourist",
-    "tiles": "DRY LAND",
-    "tilly": "grape-wave",
-    "theme": "purple",
-    "slot": "2026-12-05 08:00"
-  },
-  {
-    "date": "2026-12-02",
-    "kicker": "THIS OR THAT",
-    "title": "Jerk chicken or curry chicken?",
-    "tiles": "",
-    "tilly": "gold-wave",
-    "theme": "gold"
-  },
-  {
-    "date": "2026-11-29-pm",
-    "platform": "tiktok",
-    "kicker": "PATWAH LESSON (REEL)",
-    "title": "Christmas a come!",
-    "tiles": "GRAND MARKET",
-    "reel": true,
-    "same_as": "instagram 2026-11-29-pm",
-    "slot": "2026-12-04 19:00"
-  },
-  {
-    "date": "2026-11-30-tt",
-    "platform": "tiktok",
-    "kicker": "HOW YUH SEH... (REEL)",
-    "title": "\"I'm full\" inna patwah?",
-    "answer": "MI BELLY FULL",
-    "tilly": "coconut-cheer",
-    "theme": "gold",
-    "reel": true,
-    "bed": 3,
-    "slot": "2026-11-30 19:00"
-  },
-  {
-    "date": "2026-12-01-tt",
-    "platform": "tiktok",
-    "kicker": "PATWAH LESSON",
-    "title": "Dry land tourist",
-    "tiles": "DRY LAND",
-    "picture": "posts/2026-11-26/2026-12-01.png",
-    "slot": "2026-12-03 19:00"
-  },
-  {
-    "date": "2026-12-02-tt",
-    "platform": "tiktok",
-    "kicker": "PATWAH LESSON (REEL)",
-    "title": "Every yaad know dis one",
-    "tiles": "LIGHT GAAN",
-    "tilly": "neon-wave",
-    "theme": "night",
-    "reel": true,
-    "bed": 1,
-    "slot": "2026-12-02 19:00"
-  },
-  {
-    "date": "2026-12-01-tt-pm",
-    "platform": "tiktok",
-    "kicker": "PATWAH LESSON (REEL)",
-    "title": "Tuesday mood",
-    "tiles": "HOL A VIBE",
-    "tilly": "mint-wave",
-    "theme": "purple",
-    "reel": true,
-    "bed": 2,
-    "slot": "2026-12-08 19:00"
-  },
-  {
-    "date": "2026-11-29-noon",
-    "platform": "instagram",
-    "slot": "2026-12-06 08:00",
-    "kicker": "FILL IN DI BLANK",
-    "title": "Sunday dinner nuh complete widout ___",
-    "tilly": "coral-wave",
-    "theme": "pink"
-  },
-  {
-    "date": "2026-11-30-noon",
-    "platform": "instagram",
-    "slot": "2026-12-03 08:00",
-    "kicker": "PATWAH LESSON",
-    "title": "Buss a laugh",
-    "tiles": "BUSS A LAUGH",
-    "tilly": "chrome-cheer",
-    "theme": "sea"
-  },
-  {
-    "date": "2026-11-30-pm",
-    "platform": "instagram",
-    "slot": "2026-12-04 19:00",
-    "kicker": "HOW YUH SEH (REEL)",
-    "answer": "MI BELLY FULL",
-    "reel": true,
-    "video": "2026-11-30-tt.mp4"
-  },
-  {
-    "date": "2026-12-01-noon",
-    "platform": "instagram",
-    "slot": "2026-12-07 08:00",
-    "kicker": "GAME FEATURE",
-    "title": "Miss a day? No stress (streak freeze)",
-    "tilly": "ice-stand",
-    "theme": "night"
-  },
-  {
-    "date": "2026-12-01-pm",
-    "platform": "instagram",
-    "slot": "2026-12-08 19:00",
-    "kicker": "PATWAH LESSON (REEL)",
-    "tiles": "HOL A VIBE",
-    "reel": true,
-    "video": "2026-12-01-tt.mp4"
-  },
-  {
-    "date": "2026-11-29-tt-am",
-    "platform": "tiktok",
-    "slot": "2026-12-05 19:00",
-    "kicker": "ISLAND TOUR",
-    "picture": "posts/2026-11-26/2026-11-29.png"
-  },
-  {
-    "date": "2026-11-29-tt",
-    "platform": "tiktok",
-    "slot": "2026-11-29 19:00",
-    "kicker": "PATWAH LESSON (REEL)",
-    "tiles": "SIX LOVE",
-    "tilly": "onyx-wave",
-    "theme": "sunset",
-    "reel": true,
-    "bed": 3
-  },
-  {
-    "date": "2026-11-30-tt-am",
-    "platform": "tiktok",
-    "slot": "2026-12-07 19:00",
-    "kicker": "RARE SKIN",
-    "picture": "posts/2026-11-26/2026-11-30.png"
-  },
-  {
-    "date": "2026-11-30-tt-noon",
-    "platform": "tiktok",
-    "slot": "2026-12-06 19:00",
-    "kicker": "GAME FEATURE (REEL)",
-    "title": "Island Nights",
-    "tilly": "galaxy-wave",
-    "theme": "night",
-    "reel": true,
-    "bed": 2
-  },
-  {
-    "date": "2026-12-01-tt-am",
-    "platform": "tiktok",
-    "slot": "2026-12-01 08:00",
-    "kicker": "HOW YUH SEH (REEL)",
-    "answer": "MI TIAD",
-    "tilly": "marble-stand",
-    "theme": "pink",
-    "reel": true,
-    "bed": 1
-  },
-  {
-    "date": "2026-11-29-yt",
-    "platform": "youtube",
-    "slot": "2026-11-29 12:00",
-    "kicker": "GUESS DI WORD (REEL)",
-    "tiles": "LIKKLE MORE",
-    "reel": true,
-    "video": "2026-11-27-pm.mp4",
-    "scheduled_on": "2026-11-29"
-  },
-  {
-    "date": "2026-11-30-yt",
-    "platform": "youtube",
-    "slot": "2026-11-30 12:00",
-    "kicker": "PATWAH LESSON (REEL)",
-    "tiles": "SIX LOVE",
-    "reel": true,
-    "video": "2026-11-29-tt.mp4",
-    "scheduled_on": "2026-11-29"
-  },
-  {
-    "date": "2026-12-01-yt",
-    "platform": "youtube",
-    "slot": "2026-12-01 12:00",
-    "kicker": "GAME FEATURE (REEL)",
-    "tiles": "Island Nights",
-    "reel": true,
-    "video": "2026-11-30-tt-noon.mp4",
-    "scheduled_on": "2026-11-29"
-  },
-  {
-    "date": "2026-12-02-yt",
-    "platform": "youtube",
-    "slot": "2026-12-02 12:00",
-    "kicker": "HOW YUH SEH (REEL)",
-    "tiles": "MI BELLY FULL",
-    "reel": true,
-    "video": "2026-11-30-tt.mp4",
-    "scheduled_on": "2026-11-29"
-  },
-  {
-    "date": "2026-12-03-yt",
-    "platform": "youtube",
-    "slot": "2026-12-03 12:00",
-    "kicker": "PATWAH LESSON (REEL)",
-    "tiles": "GRAND MARKET",
-    "reel": true,
-    "video": "2026-11-29-pm.mp4",
-    "scheduled_on": "2026-11-29"
-  },
-  {
-    "date": "2026-12-04-yt",
-    "platform": "youtube",
-    "slot": "2026-12-04 12:00",
-    "kicker": "PATWAH LESSON (REEL)",
-    "tiles": "LIGHT GAAN",
-    "reel": true,
-    "video": "2026-12-02-tt.mp4",
-    "scheduled_on": "2026-11-29"
-  },
-  {
-    "date": "2026-12-05-yt",
-    "platform": "youtube",
-    "slot": "2026-12-05 12:00",
-    "kicker": "HOW YUH SEH (REEL)",
-    "tiles": "MI TIAD",
-    "reel": true,
-    "video": "2026-12-01-tt-am.mp4",
-    "scheduled_on": "2026-11-29"
-  },
-  {
-    "date": "2026-12-06-yt",
-    "platform": "youtube",
-    "slot": "2026-12-06 12:00",
-    "kicker": "PATWAH LESSON (REEL)",
-    "tiles": "HOL A VIBE",
-    "reel": true,
-    "video": "2026-12-01-tt.mp4",
-    "scheduled_on": "2026-11-29"
-  },
-  {
-    "date": "2026-12-07-yt",
-    "platform": "youtube",
-    "slot": "2026-12-07 12:00",
-    "kicker": "HOW YUH SEH (REEL)",
-    "title": "What's up?",
-    "answer": "WAH GWAAN",
-    "tilly": "sapphire-wave",
-    "theme": "sea",
-    "reel": true,
-    "bed": 2,
-    "video": "2026-12-07-yt.mp4",
-    "scheduled_on": "2026-12-05"
-  },
-  {
-    "date": "2026-12-08-yt",
-    "platform": "youtube",
-    "slot": "2026-12-08 12:00",
-    "kicker": "HOW YUH SEH (REEL)",
-    "title": "I don't know",
-    "answer": "MI NUH KNOW",
-    "tilly": "coral-stand",
-    "theme": "sunset",
-    "reel": true,
-    "bed": 3,
-    "video": "2026-12-08-yt.mp4",
-    "scheduled_on": "2026-12-05"
-  },
-  {
-    "date": "2026-12-09-yt",
-    "platform": "youtube",
-    "slot": "2026-12-09 12:00",
-    "kicker": "HOW YUH SEH (REEL)",
-    "title": "Take it easy",
-    "answer": "TEK IT EASY",
-    "tilly": "jamaica-wave",
-    "theme": "purple",
-    "reel": true,
-    "bed": 1,
-    "video": "2026-12-09-yt.mp4",
-    "scheduled_on": "2026-12-05"
-  },
-  {
-    "date": "2026-12-09-tt",
-    "platform": "tiktok",
-    "slot": "2026-12-09 19:00",
-    "kicker": "HOW YUH SEH (REEL)",
-    "title": "What's up?",
-    "answer": "WAH GWAAN",
-    "reel": true,
-    "video": "2026-12-07-yt.mp4",
-    "scheduled_on": "2026-12-05"
-  },
-  {
-    "date": "2026-12-09",
-    "platform": "instagram",
-    "slot": "2026-12-09 08:00",
-    "kicker": "HOW YUH SEH (REEL)",
-    "title": "I'm tired",
-    "answer": "MI TIAD",
-    "reel": true,
-    "video": "2026-12-01-tt-am.mp4",
-    "scheduled_on": "2026-12-05"
-  }
+ {
+  "date": "2026-11-26",
+  "kicker": "PATWAH LESSON",
+  "title": "Mek haste!",
+  "tiles": "MEK HASTE",
+  "tilly": "jamaica-wave",
+  "theme": "green"
+ },
+ {
+  "date": "2026-11-26-pm",
+  "kicker": "TAG A FRIEND",
+  "title": "Mi soon come",
+  "tiles": "MI SOON COME",
+  "tilly": "bubblegum-wave",
+  "theme": "pink"
+ },
+ {
+  "date": "2026-11-27",
+  "kicker": "HOW YUH SEH...",
+  "title": "\"I'm broke\" inna patwah?",
+  "tiles": "BRUK POCKET",
+  "tilly": "coconut-stand",
+  "theme": "gold"
+ },
+ {
+  "date": "2026-11-27-pm",
+  "kicker": "GUESS DI WORD (REEL)",
+  "title": "Yuh know dis one?",
+  "answer": "LIKKLE MORE",
+  "tilly": "sapphire-wave",
+  "theme": "night",
+  "reel": true
+ },
+ {
+  "date": "2026-11-28",
+  "kicker": "GUESS DI WORD",
+  "title": "Yuh know dis one?",
+  "tiles": "W??K G??D",
+  "tilly": "sapphire-wave",
+  "theme": "night",
+  "answer": "WALK GOOD"
+ },
+ {
+  "date": "2026-11-28-pm",
+  "kicker": "BIG WORD SUNDAY",
+  "title": "Sundays a di big one",
+  "tilly": "emerald-cheer",
+  "theme": "sea"
+ },
+ {
+  "date": "2026-11-29",
+  "kicker": "ISLAND TOUR",
+  "title": "14 parishes. One road trip.",
+  "tiles": "",
+  "tilly": "sky-cheer",
+  "theme": "sea"
+ },
+ {
+  "date": "2026-11-29-pm",
+  "kicker": "PATWAH LESSON (REEL)",
+  "title": "Christmas a come!",
+  "tiles": "GRAND MARKET",
+  "tilly": "ruby-cheer",
+  "theme": "green",
+  "reel": true,
+  "bed": 2,
+  "slot": "2026-12-01 19:00"
+ },
+ {
+  "date": "2026-11-30",
+  "kicker": "RARE SKIN",
+  "title": "Di Fire skin nuh come easy",
+  "tiles": "",
+  "tilly": "fire-cheer",
+  "theme": "sunset"
+ },
+ {
+  "date": "2026-12-01",
+  "kicker": "PATWAH LESSON",
+  "title": "Dry land tourist",
+  "tiles": "DRY LAND",
+  "tilly": "grape-wave",
+  "theme": "purple",
+  "slot": "2026-12-05 08:00"
+ },
+ {
+  "date": "2026-12-02",
+  "kicker": "THIS OR THAT",
+  "title": "Jerk chicken or curry chicken?",
+  "tiles": "",
+  "tilly": "gold-wave",
+  "theme": "gold"
+ },
+ {
+  "date": "2026-11-29-pm",
+  "platform": "tiktok",
+  "kicker": "PATWAH LESSON (REEL)",
+  "title": "Christmas a come!",
+  "tiles": "GRAND MARKET",
+  "reel": true,
+  "same_as": "instagram 2026-11-29-pm",
+  "slot": "2026-12-04 19:00"
+ },
+ {
+  "date": "2026-11-30-tt",
+  "platform": "tiktok",
+  "kicker": "HOW YUH SEH... (REEL)",
+  "title": "\"I'm full\" inna patwah?",
+  "answer": "MI BELLY FULL",
+  "tilly": "coconut-cheer",
+  "theme": "gold",
+  "reel": true,
+  "bed": 3,
+  "slot": "2026-11-30 19:00"
+ },
+ {
+  "date": "2026-12-01-tt",
+  "platform": "tiktok",
+  "kicker": "PATWAH LESSON",
+  "title": "Dry land tourist",
+  "tiles": "DRY LAND",
+  "picture": "posts/2026-11-26/2026-12-01.png",
+  "slot": "2026-12-03 19:00"
+ },
+ {
+  "date": "2026-12-02-tt",
+  "platform": "tiktok",
+  "kicker": "PATWAH LESSON (REEL)",
+  "title": "Every yaad know dis one",
+  "tiles": "LIGHT GAAN",
+  "tilly": "neon-wave",
+  "theme": "night",
+  "reel": true,
+  "bed": 1,
+  "slot": "2026-12-02 19:00"
+ },
+ {
+  "date": "2026-12-01-tt-pm",
+  "platform": "tiktok",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "I don't know",
+  "tilly": "mint-wave",
+  "theme": "purple",
+  "reel": true,
+  "bed": 2,
+  "slot": "2026-12-08 19:00",
+  "answer": "MI NUH KNOW",
+  "video": "2026-12-08-yt-v2.mp4",
+  "note": "swapped 2026-12-08 from WAH GWAAN (GWAAN is a Daily Word)"
+ },
+ {
+  "date": "2026-11-29-noon",
+  "platform": "instagram",
+  "slot": "2026-12-06 08:00",
+  "kicker": "FILL IN DI BLANK",
+  "title": "Sunday dinner nuh complete widout ___",
+  "tilly": "coral-wave",
+  "theme": "pink"
+ },
+ {
+  "date": "2026-11-30-noon",
+  "platform": "instagram",
+  "slot": "2026-12-03 08:00",
+  "kicker": "PATWAH LESSON",
+  "title": "Buss a laugh",
+  "tiles": "BUSS A LAUGH",
+  "tilly": "chrome-cheer",
+  "theme": "sea"
+ },
+ {
+  "date": "2026-11-30-pm",
+  "platform": "instagram",
+  "slot": "2026-12-04 19:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "answer": "MI BELLY FULL",
+  "reel": true,
+  "video": "2026-11-30-tt.mp4"
+ },
+ {
+  "date": "2026-12-01-noon",
+  "platform": "instagram",
+  "slot": "2026-12-07 08:00",
+  "kicker": "GAME FEATURE",
+  "title": "Miss a day? No stress (streak freeze)",
+  "tilly": "ice-stand",
+  "theme": "night"
+ },
+ {
+  "date": "2026-12-01-pm",
+  "platform": "instagram",
+  "slot": "2026-12-08 19:00",
+  "kicker": "PATWAH LESSON (REEL)",
+  "tiles": "HOL A VIBE",
+  "reel": true,
+  "video": "2026-12-01-tt.mp4"
+ },
+ {
+  "date": "2026-11-29-tt-am",
+  "platform": "tiktok",
+  "slot": "2026-12-05 19:00",
+  "kicker": "ISLAND TOUR",
+  "picture": "posts/2026-11-26/2026-11-29.png"
+ },
+ {
+  "date": "2026-11-29-tt",
+  "platform": "tiktok",
+  "slot": "2026-11-29 19:00",
+  "kicker": "PATWAH LESSON (REEL)",
+  "tiles": "SIX LOVE",
+  "tilly": "onyx-wave",
+  "theme": "sunset",
+  "reel": true,
+  "bed": 3
+ },
+ {
+  "date": "2026-11-30-tt-am",
+  "platform": "tiktok",
+  "slot": "2026-12-07 19:00",
+  "kicker": "RARE SKIN",
+  "picture": "posts/2026-11-26/2026-11-30.png"
+ },
+ {
+  "date": "2026-11-30-tt-noon",
+  "platform": "tiktok",
+  "slot": "2026-12-06 19:00",
+  "kicker": "GAME FEATURE (REEL)",
+  "title": "Island Nights",
+  "tilly": "galaxy-wave",
+  "theme": "night",
+  "reel": true,
+  "bed": 2
+ },
+ {
+  "date": "2026-12-01-tt-am",
+  "platform": "tiktok",
+  "slot": "2026-12-01 08:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "answer": "MI TIAD",
+  "tilly": "marble-stand",
+  "theme": "pink",
+  "reel": true,
+  "bed": 1
+ },
+ {
+  "date": "2026-11-29-yt",
+  "platform": "youtube",
+  "slot": "2026-11-29 12:00",
+  "kicker": "GUESS DI WORD (REEL)",
+  "tiles": "LIKKLE MORE",
+  "reel": true,
+  "video": "2026-11-27-pm.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-11-30-yt",
+  "platform": "youtube",
+  "slot": "2026-11-30 12:00",
+  "kicker": "PATWAH LESSON (REEL)",
+  "tiles": "SIX LOVE",
+  "reel": true,
+  "video": "2026-11-29-tt.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-12-01-yt",
+  "platform": "youtube",
+  "slot": "2026-12-01 12:00",
+  "kicker": "GAME FEATURE (REEL)",
+  "tiles": "Island Nights",
+  "reel": true,
+  "video": "2026-11-30-tt-noon.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-12-02-yt",
+  "platform": "youtube",
+  "slot": "2026-12-02 12:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "tiles": "MI BELLY FULL",
+  "reel": true,
+  "video": "2026-11-30-tt.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-12-03-yt",
+  "platform": "youtube",
+  "slot": "2026-12-03 12:00",
+  "kicker": "PATWAH LESSON (REEL)",
+  "tiles": "GRAND MARKET",
+  "reel": true,
+  "video": "2026-11-29-pm.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-12-04-yt",
+  "platform": "youtube",
+  "slot": "2026-12-04 12:00",
+  "kicker": "PATWAH LESSON (REEL)",
+  "tiles": "LIGHT GAAN",
+  "reel": true,
+  "video": "2026-12-02-tt.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-12-05-yt",
+  "platform": "youtube",
+  "slot": "2026-12-05 12:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "tiles": "MI TIAD",
+  "reel": true,
+  "video": "2026-12-01-tt-am.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-12-06-yt",
+  "platform": "youtube",
+  "slot": "2026-12-06 12:00",
+  "kicker": "PATWAH LESSON (REEL)",
+  "tiles": "HOL A VIBE",
+  "reel": true,
+  "video": "2026-12-01-tt.mp4",
+  "scheduled_on": "2026-11-29"
+ },
+ {
+  "date": "2026-12-07-yt",
+  "platform": "youtube",
+  "slot": "2026-12-07 12:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "What's up?",
+  "answer": "WAH GWAAN",
+  "tilly": "sapphire-wave",
+  "theme": "sea",
+  "reel": true,
+  "bed": 2,
+  "video": "2026-12-07-yt.mp4",
+  "scheduled_on": "2026-12-05"
+ },
+ {
+  "date": "2026-12-08-yt",
+  "platform": "youtube",
+  "slot": "2026-12-08 12:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "I don't know",
+  "answer": "MI NUH KNOW",
+  "tilly": "coral-stand",
+  "theme": "sunset",
+  "reel": true,
+  "bed": 3,
+  "video": "2026-12-08-yt.mp4",
+  "scheduled_on": "2026-12-05"
+ },
+ {
+  "date": "2026-12-09-yt",
+  "platform": "youtube",
+  "slot": "2026-12-09 12:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "Take it easy",
+  "answer": "TEK IT EASY",
+  "tilly": "jamaica-wave",
+  "theme": "purple",
+  "reel": true,
+  "bed": 1,
+  "video": "2026-12-09-yt.mp4",
+  "scheduled_on": "2026-12-05"
+ },
+ {
+  "date": "2026-12-09-tt",
+  "platform": "tiktok",
+  "slot": "2026-12-09 19:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "Take it easy",
+  "answer": "TEK IT EASY",
+  "reel": true,
+  "video": "2026-12-09-yt-v2.mp4",
+  "scheduled_on": "2026-12-05"
+ },
+ {
+  "date": "2026-12-09",
+  "platform": "instagram",
+  "slot": "2026-12-09 08:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "I'm tired",
+  "answer": "MI TIAD",
+  "reel": true,
+  "video": "2026-12-01-tt-am.mp4",
+  "scheduled_on": "2026-12-05"
+ },
+ {
+  "date": "2026-12-10",
+  "platform": "instagram",
+  "slot": "2026-12-10 08:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "Take it easy",
+  "answer": "TEK IT EASY",
+  "reel": true,
+  "video": "2026-12-09-yt-v2.mp4",
+  "scheduled_on": "2026-12-08"
+ },
+ {
+  "date": "2026-12-10-yt",
+  "platform": "youtube",
+  "slot": "2026-12-10 12:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "What happened?",
+  "answer": "WAH APPEN",
+  "reel": true,
+  "video": "2026-12-10-yt.mp4",
+  "scheduled_on": "2026-12-08"
+ },
+ {
+  "date": "2026-12-10-tt",
+  "platform": "tiktok",
+  "slot": "2026-12-10 19:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "What happened?",
+  "answer": "WAH APPEN",
+  "reel": true,
+  "video": "2026-12-10-yt.mp4",
+  "scheduled_on": "2026-12-08"
+ },
+ {
+  "date": "2026-12-11",
+  "platform": "instagram",
+  "slot": "2026-12-11 08:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "What happened?",
+  "answer": "WAH APPEN",
+  "reel": true,
+  "video": "2026-12-10-yt.mp4",
+  "scheduled_on": "2026-12-08"
+ },
+ {
+  "date": "2026-12-11-yt",
+  "platform": "youtube",
+  "slot": "2026-12-11 12:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "Come here!",
+  "answer": "COME YAH",
+  "reel": true,
+  "video": "2026-12-11-yt.mp4",
+  "scheduled_on": "2026-12-08"
+ },
+ {
+  "date": "2026-12-11-tt",
+  "platform": "tiktok",
+  "slot": "2026-12-11 19:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "Come here!",
+  "answer": "COME YAH",
+  "reel": true,
+  "video": "2026-12-11-yt.mp4",
+  "scheduled_on": "2026-12-08"
+ },
+ {
+  "date": "2026-12-12",
+  "platform": "instagram",
+  "slot": "2026-12-12 08:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "Come here!",
+  "answer": "COME YAH",
+  "reel": true,
+  "video": "2026-12-11-yt.mp4",
+  "scheduled_on": "2026-12-08"
+ },
+ {
+  "date": "2026-12-12-yt",
+  "platform": "youtube",
+  "slot": "2026-12-12 12:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "Let's go!",
+  "answer": "MEK WI GO",
+  "reel": true,
+  "video": "2026-12-12-yt.mp4",
+  "scheduled_on": "2026-12-08"
+ },
+ {
+  "date": "2026-12-12-tt",
+  "platform": "tiktok",
+  "slot": "2026-12-12 19:00",
+  "kicker": "HOW YUH SEH (REEL)",
+  "title": "Let's go!",
+  "answer": "MEK WI GO",
+  "reel": true,
+  "video": "2026-12-12-yt.mp4",
+  "scheduled_on": "2026-12-08"
+ }
 ]
