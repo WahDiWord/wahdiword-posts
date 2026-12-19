@@ -715,5 +715,138 @@
     "reel": true,
     "video": "2026-12-19-yt.mp4",
     "scheduled_on": "2026-12-15"
+  },
+  {
+    "date": "2026-12-20",
+    "platform": "instagram",
+    "slot": "2026-12-20 08:00",
+    "kicker": "HOW YUH SEH (REEL)",
+    "title": "I'm coming!",
+    "answer": "MI A COME",
+    "reel": true,
+    "video": "2026-12-19-yt.mp4",
+    "scheduled_on": "2026-12-19"
+  },
+  {
+    "date": "2026-12-20-yt",
+    "platform": "youtube",
+    "slot": "2026-12-20 12:00",
+    "kicker": "HOW YUH SEH (REEL)",
+    "title": "Hurry up!",
+    "answer": "MEK HASTE",
+    "reel": true,
+    "video": "2026-12-17-yt.mp4",
+    "scheduled_on": "2026-12-19",
+    "note": "re-scheduled: 2026-12-17 YouTube post errored (daily posting limit)"
+  },
+  {
+    "date": "2026-12-20-tt",
+    "platform": "tiktok",
+    "slot": "2026-12-20 19:00",
+    "kicker": "HOW YUH SEH (REEL)",
+    "title": "Where are you going?",
+    "answer": "WEH YUH A GO",
+    "reel": true,
+    "video": "2026-12-20-yt.mp4",
+    "scheduled_on": "2026-12-19"
+  },
+  {
+    "date": "2026-12-21",
+    "platform": "instagram",
+    "slot": "2026-12-21 08:00",
+    "kicker": "HOW YUH SEH (REEL)",
+    "title": "Where are you going?",
+    "answer": "WEH YUH A GO",
+    "reel": true,
+    "video": "2026-12-20-yt.mp4",
+    "scheduled_on": "2026-12-19"
+  },
+  {
+    "date": "2026-12-21-yt",
+    "platform": "youtube",
+    "slot": "2026-12-21 12:00",
+    "kicker": "HOW YUH SEH (REEL)",
+    "title": "Where are you going?",
+    "answer": "WEH YUH A GO",
+    "reel": true,
+    "video": "2026-12-20-yt.mp4",
+    "scheduled_on": "2026-12-19"
+  },
+  {
+    "date": "2026-12-21-tt",
+    "platform": "tiktok",
+    "slot": "2026-12-21 19:00",
+    "kicker": "HOW YUH SEH (REEL)",
+    "title": "Leave me alone!",
+    "answer": "LEF MI",
+    "reel": true,
+    "video": "2026-12-21-yt.mp4",
+    "scheduled_on": "2026-12-19"
+  },
+  {
+    "date": "2026-12-22",
+    "platform": "instagram",
+    "slot": "2026-12-22 08:00",
+    "kicker": "HOW YUH SEH (REEL)",
+    "title": "Leave me alone!",
+    "answer": "LEF MI",
+    "reel": true,
+    "video": "2026-12-21-yt.mp4",
+    "scheduled_on": "2026-12-19"
+  },
+  {
+    "date": "2026-12-22-yt",
+    "platform": "youtube",
+    "slot": "2026-12-22 12:00",
+    "kicker": "HOW YUH SEH (REEL)",
+    "title": "Leave me alone!",
+    "answer": "LEF MI",
+    "reel": true,
+    "video": "2026-12-21-yt.mp4",
+    "scheduled_on": "2026-12-19"
+  },
+  {
+    "date": "2026-12-22-tt",
+    "platform": "tiktok",
+    "slot": "2026-12-22 19:00",
+    "kicker": "HOW YUH SEH (REEL)",
+    "title": "What's your name?",
+    "answer": "WAH YUH NAME",
+    "reel": true,
+    "video": "2026-12-22-yt.mp4",
+    "scheduled_on": "2026-12-19"
+  },
+  {
+    "date": "2026-12-23",
+    "platform": "instagram",
+    "slot": "2026-12-23 08:00",
+    "kicker": "HOW YUH SEH (REEL)",
+    "title": "What's your name?",
+    "answer": "WAH YUH NAME",
+    "reel": true,
+    "video": "2026-12-22-yt.mp4",
+    "scheduled_on": "2026-12-19"
+  },
+  {
+    "date": "2026-12-23-yt",
+    "platform": "youtube",
+    "slot": "2026-12-23 12:00",
+    "kicker": "HOW YUH SEH (REEL)",
+    "title": "What's your name?",
+    "answer": "WAH YUH NAME",
+    "reel": true,
+    "video": "2026-12-22-yt.mp4",
+    "scheduled_on": "2026-12-19"
+  },
+  {
+    "date": "2026-12-23-tt",
+    "platform": "tiktok",
+    "slot": "2026-12-23 19:00",
+    "kicker": "HOW YUH SEH (REEL)",
+    "title": "I'm going home",
+    "answer": "MI A GO HOME",
+    "reel": true,
+    "video": "2026-12-23-yt.mp4",
+    "scheduled_on": "2026-12-19"
   }
 ]
