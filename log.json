@@ -1035,7 +1035,9 @@
     "answer": "HOW YUH DUH",
     "reel": true,
     "video": "2026-12-28-yt.mp4",
-    "scheduled_on": "2026-12-26"
+    "scheduled_on": "2026-12-26",
+    "status": "error",
+    "note": "failed: Buffer daily limit, then retries refused (YouTube auto-publishing not available on Buffer Free plan); YouTube paused by Amari 2026-12-29"
   },
   {
     "date": "2026-12-29-tt",
@@ -1068,7 +1070,9 @@
     "answer": "TEK CARE",
     "reel": true,
     "video": "2026-12-29-yt.mp4",
-    "scheduled_on": "2026-12-26"
+    "scheduled_on": "2026-12-26",
+    "status": "draft",
+    "note": "moved to Buffer drafts: YouTube paused by Amari 2026-12-29"
   },
   {
     "date": "2026-12-30-tt",
